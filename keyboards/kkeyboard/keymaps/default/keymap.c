@@ -36,7 +36,7 @@ bool process_record_user(uint16_t keycode, keyrecord_t *record) {
                 unregister_code(KC_H);
 
                 // Restore Left Control if it was held
-                if (control_disabled == 1) {
+                if (control_disabled || (get_mods() & MOD_BIT(KC_LCTL))) {
                     register_code(KC_LCTL);
                 }
                 control_disabled = 0;

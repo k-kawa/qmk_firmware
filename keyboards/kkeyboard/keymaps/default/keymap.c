@@ -6,12 +6,14 @@
 #include QMK_KEYBOARD_H
 
 
-// CTRL + H = Backspace
-const key_override_t h_key_override = ko_make_basic(MOD_MASK_CTRL, KC_H, KC_BSPC);
-
-// This globally defines all key overrides to be used
+// Disable overrides
+//
+// // CTRL + H = Backspace
+// const key_override_t h_key_override = ko_make_basic(MOD_MASK_CTRL, KC_H, KC_BSPC);
+//
+// // This globally defines all key overrides to be used
 const key_override_t *key_overrides[] = {
-	&h_key_override,
+// 	&h_key_override,
 };
 
 const uint16_t PROGMEM keymaps[][MATRIX_ROWS][MATRIX_COLS] = {
